@@ -1,0 +1,21 @@
+{
+  "name": "before-you-build",
+  "version": "0.1.1",
+  "description": "开工前的产品风险评审，面向创始人、产品团队与 AI 辅助开发者",
+  "skills": "./skills/",
+  "author": {
+    "name": "bin1874",
+    "url": "https://github.com/bin1874/before-you-build-skill"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/before-you-build",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "before-you-build"
+  ],
+  "interface": {
+    "displayName": "动手前先评审",
+    "shortDescription": "开工前的产品风险评审，面向创始人、产品团队与 AI 辅助开发者",
+    "category": "编程"
+  }
+}

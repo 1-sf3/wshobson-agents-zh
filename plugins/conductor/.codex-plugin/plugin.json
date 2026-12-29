@@ -1,0 +1,23 @@
+{
+  "name": "conductor",
+  "version": "1.2.3",
+  "description": "上下文驱动开发插件：把 AI 编程工具变成结构化项目管理工具，上下文→规格与计划→实现",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/conductor",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "context-driven-development",
+    "track-management",
+    "workflow-patterns"
+  ],
+  "interface": {
+    "displayName": "Conductor 项目管理",
+    "shortDescription": "上下文驱动开发插件：把 AI 编程工具变成结构化项目管理工具，上下文→规格与计划→实现",
+    "category": "编程"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "blockchain-web3",
+  "version": "1.2.5",
+  "description": "Solidity 智能合约开发、DeFi 协议实现、NFT 平台与 Web3 应用架构",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "api-scaffolding",
+  "version": "1.2.4",
+  "description": "REST 与 GraphQL API 脚手架、框架选型、后端架构与 API 生成",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

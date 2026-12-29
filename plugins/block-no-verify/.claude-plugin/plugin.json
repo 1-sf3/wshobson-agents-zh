@@ -1,0 +1,9 @@
+{
+  "name": "block-no-verify",
+  "version": "1.0.3",
+  "description": "PreToolUse 钩子：阻止 AI 智能体用 --no-verify、--no-gpg-sign 等绕过 git 钩子的参数",
+  "author": {
+    "name": "cskwork"
+  },
+  "license": "MIT"
+}

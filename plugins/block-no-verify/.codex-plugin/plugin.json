@@ -1,0 +1,20 @@
+{
+  "name": "block-no-verify",
+  "version": "1.0.3",
+  "description": "PreToolUse 钩子：阻止 AI 智能体用 --no-verify、--no-gpg-sign 等绕过 git 钩子的参数",
+  "skills": "./skills/",
+  "author": {
+    "name": "cskwork"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/block-no-verify",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "block-no-verify-hook"
+  ],
+  "interface": {
+    "displayName": "拦截跳过钩子",
+    "shortDescription": "PreToolUse 钩子：阻止 AI 智能体用 --no-verify、--no-gpg-sign 等绕过 git 钩子的参数",
+    "category": "编程"
+  }
+}

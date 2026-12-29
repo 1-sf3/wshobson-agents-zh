@@ -1,0 +1,22 @@
+{
+  "name": "business-analytics",
+  "version": "1.2.4",
+  "description": "业务指标分析、KPI 跟踪、财务报表与数据驱动决策",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/business-analytics",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "data-storytelling",
+    "kpi-dashboard-design"
+  ],
+  "interface": {
+    "displayName": "商业分析",
+    "shortDescription": "业务指标分析、KPI 跟踪、财务报表与数据驱动决策",
+    "category": "编程"
+  }
+}

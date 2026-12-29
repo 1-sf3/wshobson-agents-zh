@@ -1,0 +1,26 @@
+{
+  "name": "agent-teams",
+  "version": "1.0.5",
+  "description": "编排多智能体团队并行做代码审查、假设驱动调试与协同功能开发",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/agent-teams",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "multi-reviewer-patterns",
+    "parallel-debugging",
+    "parallel-feature-development",
+    "task-coordination-strategies",
+    "team-communication-protocols",
+    "team-composition-patterns"
+  ],
+  "interface": {
+    "displayName": "多智能体团队",
+    "shortDescription": "编排多智能体团队并行做代码审查、假设驱动调试与协同功能开发",
+    "category": "编程"
+  }
+}

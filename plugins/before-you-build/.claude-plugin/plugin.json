@@ -1,0 +1,10 @@
+{
+  "name": "before-you-build",
+  "version": "0.1.1",
+  "description": "开工前的产品风险评审，面向创始人、产品团队与 AI 辅助开发者",
+  "author": {
+    "name": "bin1874",
+    "url": "https://github.com/bin1874/before-you-build-skill"
+  },
+  "license": "MIT"
+}

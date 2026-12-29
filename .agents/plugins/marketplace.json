@@ -1,0 +1,684 @@
+{
+  "name": "claude-code-workflows-zh",
+  "plugins": [
+    {
+      "name": "accessibility-compliance",
+      "description": "WCAG 无障碍审计、合规校验、读屏与键盘导航 UI 测试、包容性设计",
+      "source": {
+        "source": "local",
+        "path": "./plugins/accessibility-compliance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "agent-teams",
+      "description": "编排多智能体团队并行做代码审查、假设驱动调试与协同功能开发",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agent-teams"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "api-scaffolding",
+      "description": "REST 与 GraphQL API 脚手架、框架选型、后端架构与 API 生成",
+      "source": {
+        "source": "local",
+        "path": "./plugins/api-scaffolding"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "avoid-ai-writing",
+      "description": "审计并改写读起来像机器生成的文字：README、更新日志、PR 描述、文档与博客，支持仅检测、改写、原地编辑三种模式",
+      "source": {
+        "source": "local",
+        "path": "./plugins/avoid-ai-writing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "文档"
+    },
+    {
+      "name": "backend-development",
+      "description": "后端 API 设计、GraphQL 架构、Temporal 工作流编排、测试驱动的后端开发",
+      "source": {
+        "source": "local",
+        "path": "./plugins/backend-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "before-you-build",
+      "description": "开工前的产品风险评审，面向创始人、产品团队与 AI 辅助开发者",
+      "source": {
+        "source": "local",
+        "path": "./plugins/before-you-build"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "block-no-verify",
+      "description": "PreToolUse 钩子：阻止 AI 智能体用 --no-verify、--no-gpg-sign 等绕过 git 钩子的参数",
+      "source": {
+        "source": "local",
+        "path": "./plugins/block-no-verify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "blockchain-web3",
+      "description": "Solidity 智能合约开发、DeFi 协议实现、NFT 平台与 Web3 应用架构",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blockchain-web3"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "business-analytics",
+      "description": "业务指标分析、KPI 跟踪、财务报表与数据驱动决策",
+      "source": {
+        "source": "local",
+        "path": "./plugins/business-analytics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "cicd-automation",
+      "description": "CI/CD 流水线配置、GitHub Actions/GitLab CI 工作流搭建与自动部署编排",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cicd-automation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "cloud-infrastructure",
+      "description": "AWS/Azure/GCP/OCI 云架构设计、Kubernetes 集群配置、Terraform 基础设施即代码、混合云网络与多云成本优化",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cloud-infrastructure"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "conductor",
+      "description": "上下文驱动开发插件：把 AI 编程工具变成结构化项目管理工具，上下文→规格与计划→实现",
+      "source": {
+        "source": "local",
+        "path": "./plugins/conductor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "content-marketing",
+      "description": "内容营销策略、网络调研与信息综合，服务于营销运营",
+      "source": {
+        "source": "local",
+        "path": "./plugins/content-marketing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "data-engineering",
+      "description": "ETL 流水线构建、数据仓库设计、批处理工作流与数据驱动的功能开发",
+      "source": {
+        "source": "local",
+        "path": "./plugins/data-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "database-design",
+      "description": "面向生产系统的数据库架构、模式设计与 SQL 优化",
+      "source": {
+        "source": "local",
+        "path": "./plugins/database-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "developer-essentials",
+      "description": "核心开发技能集：Git 工作流、SQL 优化、错误处理、代码审查、E2E 测试、认证、调试与 monorepo 管理",
+      "source": {
+        "source": "local",
+        "path": "./plugins/developer-essentials"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "dgx-spark-ops",
+      "description": "NVIDIA DGX Spark（GB10 Grace Blackwell）环境运维：aarch64/CUDA-13 栈搭建、训练坑位预检、统一内存与散热管理",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dgx-spark-ops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "documentation-generation",
+      "description": "OpenAPI 规格生成、Mermaid 图表、教程写作与 API 参考文档",
+      "source": {
+        "source": "local",
+        "path": "./plugins/documentation-generation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "documentation-standards",
+      "description": "HADS 人机文档标准：让文档同时高效服务人类读者与 AI 模型的语义标注规范，附带带出处链接与 git 指纹的知识库模式",
+      "source": {
+        "source": "local",
+        "path": "./plugins/documentation-standards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "dotnet-contribution",
+      "description": "生产级 .NET 后端开发：C#、ASP.NET Core、Entity Framework Core 与 Dapper",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dotnet-contribution"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "file-conversion",
+      "description": "用本机已装工具转换常见图片、音频、视频、文档与数据格式，保留原件",
+      "source": {
+        "source": "local",
+        "path": "./plugins/file-conversion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "framework-migration",
+      "description": "框架升级、迁移规划与架构转型工作流",
+      "source": {
+        "source": "local",
+        "path": "./plugins/framework-migration"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "frontend-mobile-development",
+      "description": "跨平台前端 UI 开发与移动应用实现",
+      "source": {
+        "source": "local",
+        "path": "./plugins/frontend-mobile-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "game-development",
+      "description": "Unity 游戏开发（C# 脚本）、Minecraft 服务器插件开发（Bukkit/Spigot API）",
+      "source": {
+        "source": "local",
+        "path": "./plugins/game-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "hermes-tweet",
+      "description": "Hermes Agent 插件：公开 X/Twitter 调研，以及需审批的私密或状态变更操作",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hermes-tweet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "营销"
+    },
+    {
+      "name": "hr-legal-compliance",
+      "description": "HR 政策文档、法律合规模板（GDPR/SOC2/HIPAA）、雇佣合同与法规文档",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hr-legal-compliance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "incident-response",
+      "description": "生产事故管理、分诊工作流与自动事故处置",
+      "source": {
+        "source": "local",
+        "path": "./plugins/incident-response"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "javascript-typescript",
+      "description": "JavaScript 与 TypeScript 开发：ES6+、Node.js、React 与现代 Web 框架",
+      "source": {
+        "source": "local",
+        "path": "./plugins/javascript-typescript"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "kubernetes-operations",
+      "description": "Kubernetes 清单生成、网络配置、安全策略、可观测性搭建、GitOps 工作流与自动扩缩容",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kubernetes-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "llm-application-dev",
+      "description": "LLM 应用开发：LangGraph、RAG 系统、向量检索与面向 Claude/GPT 的 AI 智能体架构",
+      "source": {
+        "source": "local",
+        "path": "./plugins/llm-application-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "llm-finetuning",
+      "description": "评测门控的 LLM 微调全生命周期：LoRA/QLoRA SFT、偏好优化（DPO/ORPO/KTO）、GRPO/RLVR、视觉 SFT 与量化导出",
+      "source": {
+        "source": "local",
+        "path": "./plugins/llm-finetuning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "machine-learning-ops",
+      "description": "ML 模型训练流水线、超参调优、模型部署自动化、实验跟踪与 MLOps 工作流",
+      "source": {
+        "source": "local",
+        "path": "./plugins/machine-learning-ops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "motion-design",
+      "description": "在锁定镜头表上规划视频镜头，用联系表核对成片后再交付",
+      "source": {
+        "source": "local",
+        "path": "./plugins/motion-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "observability-monitoring",
+      "description": "指标采集、日志基础设施、分布式追踪、SLO 实现与监控仪表盘",
+      "source": {
+        "source": "local",
+        "path": "./plugins/observability-monitoring"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "payment-processing",
+      "description": "支付网关集成（Stripe、PayPal）、结账流程实现、订阅计费与 PCI 合规",
+      "source": {
+        "source": "local",
+        "path": "./plugins/payment-processing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "plugin-eval",
+      "description": "Claude Code 插件与技能的静态检查，附实验性的 LLM 技能评分",
+      "source": {
+        "source": "local",
+        "path": "./plugins/plugin-eval"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "pptx-deck-creation",
+      "description": "制作可交付、可编辑的 PowerPoint：先定规格、坐标明确、只读参考分析与质量门禁",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pptx-deck-creation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "创意"
+    },
+    {
+      "name": "protect-mcp",
+      "description": "Cedar 策略强制 + Ed25519 签名回执，覆盖每一次工具调用，回执可离线独立验证",
+      "source": {
+        "source": "local",
+        "path": "./plugins/protect-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "python-development",
+      "description": "现代 Python 开发：Python 3.12+、Django、FastAPI、异步模式与生产最佳实践",
+      "source": {
+        "source": "local",
+        "path": "./plugins/python-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "quantitative-trading",
+      "description": "量化分析、算法交易策略、金融建模、组合风险管理与回测",
+      "source": {
+        "source": "local",
+        "path": "./plugins/quantitative-trading"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "reverse-engineering",
+      "description": "二进制逆向、恶意软件分析、固件安全与软件保护研究，面向授权安全研究、CTF 与防御安全",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reverse-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "review-agent-governance",
+      "description": "AI 智能体发 PR 审查、评论、合并或改 CI 配置前，必须有人类审批信号，Cedar 门控加回执签名",
+      "source": {
+        "source": "local",
+        "path": "./plugins/review-agent-governance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "security-scanning",
+      "description": "SAST 分析、依赖漏洞扫描、OWASP Top 10 合规、容器安全扫描与自动安全加固",
+      "source": {
+        "source": "local",
+        "path": "./plugins/security-scanning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "shell-scripting",
+      "description": "生产级 Bash 脚本：防御式编程、POSIX 合规与完整测试",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shell-scripting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "ship-mate",
+      "description": "你的 AI 开发队友：把故事文件变成已交付、已审查、已测试的功能，编排→架构→开发→PR 审查→QA→Playwright 全流程",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ship-mate"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "signed-audit-trails",
+      "description": "教学技能：为工具调用做签名审计轨迹，Cedar 门控加 Ed25519 回执、离线验证与 CI/CD 集成，与 protect-mcp 配套",
+      "source": {
+        "source": "local",
+        "path": "./plugins/signed-audit-trails"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "skill-forge-essentials",
+      "description": "三个行为技能，针对 AI 特有失败模式：智能体生成的隐藏代码债、上下文压缩失忆、Design Mode 编辑不精确",
+      "source": {
+        "source": "local",
+        "path": "./plugins/skill-forge-essentials"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "social-publishing",
+      "description": "跨 13 个平台排期发布：X、LinkedIn、Instagram、Facebook、TikTok、Discord、Telegram、YouTube、Reddit、WordPress、Pinterest",
+      "source": {
+        "source": "local",
+        "path": "./plugins/social-publishing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "startup-business-analyst",
+      "description": "全面的创业商业分析：市场规模（TAM/SAM/SOM）、财务建模、团队规划与战略调研",
+      "source": {
+        "source": "local",
+        "path": "./plugins/startup-business-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "superself",
+      "description": "驱动 Superself self CLI：项目状态的版本管理——目标、决策、工作单元、报告，存为代码仓外的只追加事件日志",
+      "source": {
+        "source": "local",
+        "path": "./plugins/superself"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "systems-programming",
+      "description": "Rust、Go、C、C++ 系统编程，面向性能关键与底层开发",
+      "source": {
+        "source": "local",
+        "path": "./plugins/systems-programming"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    },
+    {
+      "name": "ui-design",
+      "description": "移动端（iOS、Android、React Native）与 Web 应用的全面 UI/UX 设计：设计系统、无障碍与现代模式",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ui-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "编程"
+    }
+  ],
+  "interface": {
+    "displayName": "社区插件 · 中文版（wshobson）"
+  }
+}

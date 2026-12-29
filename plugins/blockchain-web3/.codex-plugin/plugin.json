@@ -1,0 +1,24 @@
+{
+  "name": "blockchain-web3",
+  "version": "1.2.5",
+  "description": "Solidity 智能合约开发、DeFi 协议实现、NFT 平台与 Web3 应用架构",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/blockchain-web3",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "defi-protocol-templates",
+    "nft-standards",
+    "solidity-security",
+    "web3-testing"
+  ],
+  "interface": {
+    "displayName": "区块链 Web3",
+    "shortDescription": "Solidity 智能合约开发、DeFi 协议实现、NFT 平台与 Web3 应用架构",
+    "category": "编程"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "conductor",
+  "version": "1.2.3",
+  "description": "上下文驱动开发插件：把 AI 编程工具变成结构化项目管理工具，上下文→规格与计划→实现",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "Apache-2.0"
+}

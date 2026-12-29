@@ -1,0 +1,21 @@
+{
+  "name": "avoid-ai-writing",
+  "version": "1.0.0",
+  "description": "审计并改写读起来像机器生成的文字：README、更新日志、PR 描述、文档与博客，支持仅检测、改写、原地编辑三种模式",
+  "skills": "./skills/",
+  "author": {
+    "name": "Conor Bronsdon",
+    "url": "https://github.com/conorbronsdon"
+  },
+  "homepage": "https://github.com/conorbronsdon/avoid-ai-writing",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "avoid-ai-writing"
+  ],
+  "interface": {
+    "displayName": "去 AI 味写作",
+    "shortDescription": "审计并改写读起来像机器生成的文字：README、更新日志、PR 描述、文档与博客，支持仅检测、改写、原地编辑三种模式",
+    "category": "文档"
+  }
+}
