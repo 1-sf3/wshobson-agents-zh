@@ -1,0 +1,10 @@
+{
+  "name": "hr-legal-compliance",
+  "version": "1.2.3",
+  "description": "HR 政策文档、法律合规模板（GDPR/SOC2/HIPAA）、雇佣合同与法规文档",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

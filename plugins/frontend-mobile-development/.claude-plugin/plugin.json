@@ -1,0 +1,10 @@
+{
+  "name": "frontend-mobile-development",
+  "version": "1.2.4",
+  "description": "跨平台前端 UI 开发与移动应用实现",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

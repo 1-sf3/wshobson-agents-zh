@@ -1,0 +1,10 @@
+{
+  "name": "dotnet-contribution",
+  "version": "1.0.2",
+  "description": "生产级 .NET 后端开发：C#、ASP.NET Core、Entity Framework Core 与 Dapper",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

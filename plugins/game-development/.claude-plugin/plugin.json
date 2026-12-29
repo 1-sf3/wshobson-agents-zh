@@ -1,0 +1,10 @@
+{
+  "name": "game-development",
+  "version": "1.2.5",
+  "description": "Unity 游戏开发（C# 脚本）、Minecraft 服务器插件开发（Bukkit/Spigot API）",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

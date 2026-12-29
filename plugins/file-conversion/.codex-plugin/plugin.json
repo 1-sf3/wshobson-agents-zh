@@ -1,0 +1,22 @@
+{
+  "name": "file-conversion",
+  "version": "2.0.0",
+  "description": "用本机已装工具转换常见图片、音频、视频、文档与数据格式，保留原件",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com",
+    "url": "https://github.com/wshobson"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/file-conversion",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "file-conversion"
+  ],
+  "interface": {
+    "displayName": "文件格式转换",
+    "shortDescription": "用本机已装工具转换常见图片、音频、视频、文档与数据格式，保留原件",
+    "category": "编程"
+  }
+}

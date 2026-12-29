@@ -1,0 +1,10 @@
+{
+  "name": "documentation-generation",
+  "version": "1.2.4",
+  "description": "OpenAPI 规格生成、Mermaid 图表、教程写作与 API 参考文档",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "content-marketing",
+  "version": "1.3.0",
+  "description": "内容营销策略、网络调研与信息综合，服务于营销运营",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

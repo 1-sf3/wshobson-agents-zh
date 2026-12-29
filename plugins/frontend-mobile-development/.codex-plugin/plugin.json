@@ -1,0 +1,24 @@
+{
+  "name": "frontend-mobile-development",
+  "version": "1.2.4",
+  "description": "跨平台前端 UI 开发与移动应用实现",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-development",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "nextjs-app-router-patterns",
+    "react-native-architecture",
+    "react-state-management",
+    "tailwind-design-system"
+  ],
+  "interface": {
+    "displayName": "前端与移动开发",
+    "shortDescription": "跨平台前端 UI 开发与移动应用实现",
+    "category": "编程"
+  }
+}

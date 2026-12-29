@@ -1,0 +1,10 @@
+{
+  "name": "incident-response",
+  "version": "1.4.2",
+  "description": "生产事故管理、分诊工作流与自动事故处置",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

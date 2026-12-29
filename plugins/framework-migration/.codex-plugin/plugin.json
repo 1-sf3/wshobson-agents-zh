@@ -1,0 +1,24 @@
+{
+  "name": "framework-migration",
+  "version": "1.3.3",
+  "description": "框架升级、迁移规划与架构转型工作流",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/framework-migration",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "angular-migration",
+    "database-migration",
+    "dependency-upgrade",
+    "react-modernization"
+  ],
+  "interface": {
+    "displayName": "框架迁移",
+    "shortDescription": "框架升级、迁移规划与架构转型工作流",
+    "category": "编程"
+  }
+}

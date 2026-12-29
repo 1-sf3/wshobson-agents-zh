@@ -1,0 +1,31 @@
+{
+  "name": "developer-essentials",
+  "version": "1.0.5",
+  "description": "核心开发技能集：Git 工作流、SQL 优化、错误处理、代码审查、E2E 测试、认证、调试与 monorepo 管理",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/developer-essentials",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "auth-implementation-patterns",
+    "bazel-build-optimization",
+    "code-review-excellence",
+    "debugging-strategies",
+    "e2e-testing-patterns",
+    "error-handling-patterns",
+    "git-advanced-workflows",
+    "monorepo-management",
+    "nx-workspace-patterns",
+    "sql-optimization-patterns",
+    "turborepo-caching"
+  ],
+  "interface": {
+    "displayName": "开发者必备",
+    "shortDescription": "核心开发技能集：Git 工作流、SQL 优化、错误处理、代码审查、E2E 测试、认证、调试与 monorepo 管理",
+    "category": "编程"
+  }
+}

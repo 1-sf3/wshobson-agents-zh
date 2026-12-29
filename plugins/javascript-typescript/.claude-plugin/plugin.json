@@ -1,0 +1,10 @@
+{
+  "name": "javascript-typescript",
+  "version": "1.2.7",
+  "description": "JavaScript 与 TypeScript 开发：ES6+、Node.js、React 与现代 Web 框架",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

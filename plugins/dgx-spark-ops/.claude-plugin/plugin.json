@@ -1,0 +1,10 @@
+{
+  "name": "dgx-spark-ops",
+  "version": "1.0.1",
+  "description": "NVIDIA DGX Spark（GB10 Grace Blackwell）环境运维：aarch64/CUDA-13 栈搭建、训练坑位预检、统一内存与散热管理",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

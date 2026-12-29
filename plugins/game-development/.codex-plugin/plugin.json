@@ -1,0 +1,22 @@
+{
+  "name": "game-development",
+  "version": "1.2.5",
+  "description": "Unity 游戏开发（C# 脚本）、Minecraft 服务器插件开发（Bukkit/Spigot API）",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/game-development",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "godot-gdscript-patterns",
+    "unity-ecs-patterns"
+  ],
+  "interface": {
+    "displayName": "游戏开发",
+    "shortDescription": "Unity 游戏开发（C# 脚本）、Minecraft 服务器插件开发（Bukkit/Spigot API）",
+    "category": "编程"
+  }
+}

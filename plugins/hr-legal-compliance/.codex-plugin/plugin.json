@@ -1,0 +1,22 @@
+{
+  "name": "hr-legal-compliance",
+  "version": "1.2.3",
+  "description": "HR 政策文档、法律合规模板（GDPR/SOC2/HIPAA）、雇佣合同与法规文档",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/hr-legal-compliance",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "employment-contract-templates",
+    "gdpr-data-handling"
+  ],
+  "interface": {
+    "displayName": "HR 与法务合规",
+    "shortDescription": "HR 政策文档、法律合规模板（GDPR/SOC2/HIPAA）、雇佣合同与法规文档",
+    "category": "编程"
+  }
+}

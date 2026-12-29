@@ -1,0 +1,21 @@
+{
+  "name": "dotnet-contribution",
+  "version": "1.0.2",
+  "description": "生产级 .NET 后端开发：C#、ASP.NET Core、Entity Framework Core 与 Dapper",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/dotnet-contribution",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "dotnet-backend-patterns"
+  ],
+  "interface": {
+    "displayName": ".NET 开发",
+    "shortDescription": "生产级 .NET 后端开发：C#、ASP.NET Core、Entity Framework Core 与 Dapper",
+    "category": "编程"
+  }
+}

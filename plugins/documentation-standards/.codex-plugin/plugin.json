@@ -1,0 +1,22 @@
+{
+  "name": "documentation-standards",
+  "version": "1.1.0",
+  "description": "HADS 人机文档标准：让文档同时高效服务人类读者与 AI 模型的语义标注规范，附带带出处链接与 git 指纹的知识库模式",
+  "skills": "./skills/",
+  "author": {
+    "name": "Niksa Barlovic",
+    "email": "catcam@gmail.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/documentation-standards",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "grounded-vault",
+    "hads"
+  ],
+  "interface": {
+    "displayName": "文档标准",
+    "shortDescription": "HADS 人机文档标准：让文档同时高效服务人类读者与 AI 模型的语义标注规范，附带带出处链接与 git 指纹的知识库模式",
+    "category": "编程"
+  }
+}

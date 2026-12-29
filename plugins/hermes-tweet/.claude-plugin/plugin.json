@@ -1,0 +1,13 @@
+{
+  "name": "hermes-tweet",
+  "version": "0.1.13",
+  "description": "Hermes Agent 插件：公开 X/Twitter 调研，以及需审批的私密或状态变更操作",
+  "author": {
+    "name": "Xquik",
+    "url": "https://github.com/Xquik-dev"
+  },
+  "homepage": "https://github.com/Xquik-dev/hermes-tweet#readme",
+  "repository": "https://github.com/Xquik-dev/hermes-tweet",
+  "license": "MIT",
+  "category": "marketing"
+}
