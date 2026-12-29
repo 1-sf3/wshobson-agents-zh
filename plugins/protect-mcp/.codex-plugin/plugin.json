@@ -1,0 +1,21 @@
+{
+  "name": "protect-mcp",
+  "version": "0.2.6",
+  "description": "Cedar 策略强制 + Ed25519 签名回执，覆盖每一次工具调用，回执可离线独立验证",
+  "skills": "./skills/",
+  "author": {
+    "name": "Tom Farley",
+    "email": "tommy@scopeblind.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/protect-mcp",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "protect-mcp-setup"
+  ],
+  "interface": {
+    "displayName": "MCP 工具治理",
+    "shortDescription": "Cedar 策略强制 + Ed25519 签名回执，覆盖每一次工具调用，回执可离线独立验证",
+    "category": "编程"
+  }
+}

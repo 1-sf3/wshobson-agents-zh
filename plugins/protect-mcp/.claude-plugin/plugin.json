@@ -1,0 +1,10 @@
+{
+  "name": "protect-mcp",
+  "version": "0.2.6",
+  "description": "Cedar 策略强制 + Ed25519 签名回执，覆盖每一次工具调用，回执可离线独立验证",
+  "author": {
+    "name": "Tom Farley",
+    "email": "tommy@scopeblind.com"
+  },
+  "license": "MIT"
+}

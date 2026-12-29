@@ -1,0 +1,10 @@
+{
+  "name": "quantitative-trading",
+  "version": "1.2.4",
+  "description": "量化分析、算法交易策略、金融建模、组合风险管理与回测",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "reverse-engineering",
+  "version": "1.0.2",
+  "description": "二进制逆向、恶意软件分析、固件安全与软件保护研究，面向授权安全研究、CTF 与防御安全",
+  "author": {
+    "name": "Dávid Balatoni",
+    "url": "https://github.com/balcsida"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "quantitative-trading",
+  "version": "1.2.4",
+  "description": "量化分析、算法交易策略、金融建模、组合风险管理与回测",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/quantitative-trading",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "backtesting-frameworks",
+    "forecast-audit",
+    "risk-metrics-calculation"
+  ],
+  "interface": {
+    "displayName": "量化交易",
+    "shortDescription": "量化分析、算法交易策略、金融建模、组合风险管理与回测",
+    "category": "编程"
+  }
+}

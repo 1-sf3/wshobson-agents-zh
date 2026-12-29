@@ -1,0 +1,24 @@
+{
+  "name": "reverse-engineering",
+  "version": "1.0.2",
+  "description": "二进制逆向、恶意软件分析、固件安全与软件保护研究，面向授权安全研究、CTF 与防御安全",
+  "skills": "./skills/",
+  "author": {
+    "name": "Dávid Balatoni",
+    "url": "https://github.com/balcsida"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/reverse-engineering",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "anti-reversing-techniques",
+    "binary-analysis-patterns",
+    "memory-forensics",
+    "protocol-reverse-engineering"
+  ],
+  "interface": {
+    "displayName": "逆向工程",
+    "shortDescription": "二进制逆向、恶意软件分析、固件安全与软件保护研究，面向授权安全研究、CTF 与防御安全",
+    "category": "编程"
+  }
+}

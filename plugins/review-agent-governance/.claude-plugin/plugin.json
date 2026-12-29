@@ -1,0 +1,10 @@
+{
+  "name": "review-agent-governance",
+  "version": "0.4.1",
+  "description": "AI 智能体发 PR 审查、评论、合并或改 CI 配置前，必须有人类审批信号，Cedar 门控加回执签名",
+  "author": {
+    "name": "Tom Farley",
+    "email": "tommy@scopeblind.com"
+  },
+  "license": "MIT"
+}

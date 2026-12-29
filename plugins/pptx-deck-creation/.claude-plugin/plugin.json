@@ -1,0 +1,26 @@
+{
+  "name": "pptx-deck-creation",
+  "version": "1.0.1",
+  "description": "制作可交付、可编辑的 PowerPoint：先定规格、坐标明确、只读参考分析与质量门禁",
+  "author": {
+    "name": "kimtth"
+  },
+  "repository": "https://github.com/kimtth/agent-pptify-kit",
+  "license": "MIT",
+  "category": "creative",
+  "keywords": [
+    "powerpoint",
+    "pptx",
+    "presentations",
+    "slide-decks",
+    "deck-generation",
+    "slide-design"
+  ],
+  "skills": [
+    "./skills/pptx-deck-context",
+    "./skills/pptx-slide-specification",
+    "./skills/pptx-visual-assets",
+    "./skills/pptx-reference-deck-analysis",
+    "./skills/pptx-quality-gates"
+  ]
+}
