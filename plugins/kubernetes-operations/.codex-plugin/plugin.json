@@ -1,0 +1,24 @@
+{
+  "name": "kubernetes-operations",
+  "version": "1.2.6",
+  "description": "Kubernetes 清单生成、网络配置、安全策略、可观测性搭建、GitOps 工作流与自动扩缩容",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/kubernetes-operations",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "gitops-workflow",
+    "helm-chart-scaffolding",
+    "k8s-manifest-generator",
+    "k8s-security-policies"
+  ],
+  "interface": {
+    "displayName": "Kubernetes 运维",
+    "shortDescription": "Kubernetes 清单生成、网络配置、安全策略、可观测性搭建、GitOps 工作流与自动扩缩容",
+    "category": "编程"
+  }
+}

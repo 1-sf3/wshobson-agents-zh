@@ -1,0 +1,10 @@
+{
+  "name": "machine-learning-ops",
+  "version": "1.2.4",
+  "description": "ML 模型训练流水线、超参调优、模型部署自动化、实验跟踪与 MLOps 工作流",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

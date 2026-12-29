@@ -1,0 +1,21 @@
+{
+  "name": "motion-design",
+  "version": "0.1.1",
+  "description": "在锁定镜头表上规划视频镜头，用联系表核对成片后再交付",
+  "skills": "./skills/",
+  "author": {
+    "name": "Oluwatoba Daniel",
+    "url": "https://github.com/tobadaniel"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/motion-design",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "shot-sheet-qc"
+  ],
+  "interface": {
+    "displayName": "动态设计",
+    "shortDescription": "在锁定镜头表上规划视频镜头，用联系表核对成片后再交付",
+    "category": "编程"
+  }
+}

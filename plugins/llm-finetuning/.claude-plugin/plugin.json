@@ -1,0 +1,10 @@
+{
+  "name": "llm-finetuning",
+  "version": "1.0.1",
+  "description": "评测门控的 LLM 微调全生命周期：LoRA/QLoRA SFT、偏好优化（DPO/ORPO/KTO）、GRPO/RLVR、视觉 SFT 与量化导出",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

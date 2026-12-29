@@ -1,0 +1,24 @@
+{
+  "name": "payment-processing",
+  "version": "1.2.6",
+  "description": "支付网关集成（Stripe、PayPal）、结账流程实现、订阅计费与 PCI 合规",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/payment-processing",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "billing-automation",
+    "paypal-integration",
+    "pci-compliance",
+    "stripe-integration"
+  ],
+  "interface": {
+    "displayName": "支付处理",
+    "shortDescription": "支付网关集成（Stripe、PayPal）、结账流程实现、订阅计费与 PCI 合规",
+    "category": "编程"
+  }
+}

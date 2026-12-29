@@ -1,0 +1,24 @@
+{
+  "name": "observability-monitoring",
+  "version": "1.2.8",
+  "description": "指标采集、日志基础设施、分布式追踪、SLO 实现与监控仪表盘",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/observability-monitoring",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "distributed-tracing",
+    "grafana-dashboards",
+    "prometheus-configuration",
+    "slo-implementation"
+  ],
+  "interface": {
+    "displayName": "可观测性与监控",
+    "shortDescription": "指标采集、日志基础设施、分布式追踪、SLO 实现与监控仪表盘",
+    "category": "编程"
+  }
+}

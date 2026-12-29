@@ -1,0 +1,10 @@
+{
+  "name": "kubernetes-operations",
+  "version": "1.2.6",
+  "description": "Kubernetes 清单生成、网络配置、安全策略、可观测性搭建、GitOps 工作流与自动扩缩容",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

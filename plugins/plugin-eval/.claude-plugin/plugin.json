@@ -1,0 +1,5 @@
+{
+  "name": "plugin-eval",
+  "version": "0.1.12",
+  "description": "Claude Code 插件与技能的静态检查，附实验性的 LLM 技能评分"
+}

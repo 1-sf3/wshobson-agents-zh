@@ -1,0 +1,10 @@
+{
+  "name": "llm-application-dev",
+  "description": "LLM 应用开发：LangGraph、RAG 系统、向量检索与面向 Claude/GPT 的 AI 智能体架构",
+  "version": "2.0.15",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

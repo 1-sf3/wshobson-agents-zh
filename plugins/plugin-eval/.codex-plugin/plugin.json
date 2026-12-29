@@ -1,0 +1,22 @@
+{
+  "name": "plugin-eval",
+  "version": "0.1.12",
+  "description": "Claude Code 插件与技能的静态检查，附实验性的 LLM 技能评分",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com",
+    "url": "https://github.com/wshobson"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/plugin-eval",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "evaluation-methodology"
+  ],
+  "interface": {
+    "displayName": "插件评测",
+    "shortDescription": "Claude Code 插件与技能的静态检查，附实验性的 LLM 技能评分",
+    "category": "编程"
+  }
+}

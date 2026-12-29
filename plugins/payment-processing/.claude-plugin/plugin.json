@@ -1,0 +1,10 @@
+{
+  "name": "payment-processing",
+  "version": "1.2.6",
+  "description": "支付网关集成（Stripe、PayPal）、结账流程实现、订阅计费与 PCI 合规",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

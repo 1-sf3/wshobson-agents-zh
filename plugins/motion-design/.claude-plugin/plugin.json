@@ -1,0 +1,12 @@
+{
+  "author": {
+    "name": "Oluwatoba Daniel",
+    "url": "https://github.com/tobadaniel"
+  },
+  "description": "在锁定镜头表上规划视频镜头，用联系表核对成片后再交付",
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/motion-design",
+  "license": "MIT",
+  "name": "motion-design",
+  "repository": "https://github.com/wshobson/agents",
+  "version": "0.1.1"
+}

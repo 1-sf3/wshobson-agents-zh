@@ -1,0 +1,22 @@
+{
+  "name": "machine-learning-ops",
+  "version": "1.2.4",
+  "description": "ML 模型训练流水线、超参调优、模型部署自动化、实验跟踪与 MLOps 工作流",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/machine-learning-ops",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "ml-pipeline-workflow",
+    "recsys-pipeline-architect"
+  ],
+  "interface": {
+    "displayName": "机器学习运维",
+    "shortDescription": "ML 模型训练流水线、超参调优、模型部署自动化、实验跟踪与 MLOps 工作流",
+    "category": "编程"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "observability-monitoring",
+  "version": "1.2.8",
+  "description": "指标采集、日志基础设施、分布式追踪、SLO 实现与监控仪表盘",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

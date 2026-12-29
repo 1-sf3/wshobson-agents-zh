@@ -1,0 +1,30 @@
+{
+  "name": "llm-finetuning",
+  "version": "1.0.1",
+  "description": "评测门控的 LLM 微调全生命周期：LoRA/QLoRA SFT、偏好优化（DPO/ORPO/KTO）、GRPO/RLVR、视觉 SFT 与量化导出",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/llm-finetuning",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "checkpoint-promotion",
+    "dataset-curation",
+    "eval-harness-first",
+    "finetuning-method-selection",
+    "grpo-rlvr-training",
+    "lora-qlora-recipes",
+    "preference-optimization",
+    "quantized-export",
+    "trace-to-training-data",
+    "vision-sft"
+  ],
+  "interface": {
+    "displayName": "LLM 微调",
+    "shortDescription": "评测门控的 LLM 微调全生命周期：LoRA/QLoRA SFT、偏好优化（DPO/ORPO/KTO）、GRPO/RLVR、视觉 SFT 与量化导出",
+    "category": "编程"
+  }
+}
