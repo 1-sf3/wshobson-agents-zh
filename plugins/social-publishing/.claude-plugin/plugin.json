@@ -1,0 +1,11 @@
+{
+  "name": "social-publishing",
+  "version": "1.0.2",
+  "description": "跨 13 个平台排期发布：X、LinkedIn、Instagram、Facebook、TikTok、Discord、Telegram、YouTube、Reddit、WordPress、Pinterest",
+  "author": {
+    "name": "ndesv21",
+    "url": "https://github.com/ndesv21"
+  },
+  "homepage": "https://getsocialclaw.com",
+  "license": "MIT"
+}

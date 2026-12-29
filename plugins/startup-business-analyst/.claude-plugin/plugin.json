@@ -1,0 +1,10 @@
+{
+  "name": "startup-business-analyst",
+  "description": "全面的创业商业分析：市场规模（TAM/SAM/SOM）、财务建模、团队规划与战略调研",
+  "version": "1.0.9",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}

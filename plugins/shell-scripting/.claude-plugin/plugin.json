@@ -1,0 +1,10 @@
+{
+  "name": "shell-scripting",
+  "version": "1.2.6",
+  "description": "生产级 Bash 脚本：防御式编程、POSIX 合规与完整测试",
+  "author": {
+    "name": "Ryan Snodgrass",
+    "url": "https://github.com/rsnodgrass"
+  },
+  "license": "MIT"
+}

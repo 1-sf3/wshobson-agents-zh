@@ -1,0 +1,10 @@
+{
+  "name": "skill-forge-essentials",
+  "version": "1.0.0",
+  "description": "三个行为技能，针对 AI 特有失败模式：智能体生成的隐藏代码债、上下文压缩失忆、Design Mode 编辑不精确",
+  "author": {
+    "name": "Adit Jain",
+    "email": "aditjain2005@gmail.com"
+  },
+  "license": "MIT"
+}

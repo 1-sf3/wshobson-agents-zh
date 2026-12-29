@@ -1,0 +1,28 @@
+{
+  "name": "ship-mate",
+  "version": "1.0.5",
+  "description": "你的 AI 开发队友：把故事文件变成已交付、已审查、已测试的功能，编排→架构→开发→PR 审查→QA→Playwright 全流程",
+  "skills": "./skills/",
+  "author": {
+    "name": "Pranay Yadav",
+    "email": "pranayyadav08@gmail.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/ship-mate",
+  "repository": "https://github.com/gh0sty02/ship-mate.git",
+  "license": "MIT",
+  "keywords": [
+    "pipeline",
+    "automation",
+    "orchestration",
+    "code-review",
+    "qa",
+    "playwright",
+    "multi-agent",
+    "dev-workflow"
+  ],
+  "interface": {
+    "displayName": "Ship Mate 交付队友",
+    "shortDescription": "你的 AI 开发队友：把故事文件变成已交付、已审查、已测试的功能，编排→架构→开发→PR 审查→QA→Playwright 全流程",
+    "category": "编程"
+  }
+}

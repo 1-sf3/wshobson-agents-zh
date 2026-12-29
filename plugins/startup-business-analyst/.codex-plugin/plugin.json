@@ -1,0 +1,25 @@
+{
+  "name": "startup-business-analyst",
+  "version": "1.0.9",
+  "description": "全面的创业商业分析：市场规模（TAM/SAM/SOM）、财务建模、团队规划与战略调研",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/startup-business-analyst",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "competitive-landscape",
+    "market-sizing-analysis",
+    "startup-financial-modeling",
+    "startup-metrics-framework",
+    "team-composition-analysis"
+  ],
+  "interface": {
+    "displayName": "创业商业分析",
+    "shortDescription": "全面的创业商业分析：市场规模（TAM/SAM/SOM）、财务建模、团队规划与战略调研",
+    "category": "编程"
+  }
+}

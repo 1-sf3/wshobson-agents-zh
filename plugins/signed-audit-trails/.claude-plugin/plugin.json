@@ -1,0 +1,10 @@
+{
+  "name": "signed-audit-trails",
+  "version": "0.2.2",
+  "description": "教学技能：为工具调用做签名审计轨迹，Cedar 门控加 Ed25519 回执、离线验证与 CI/CD 集成，与 protect-mcp 配套",
+  "author": {
+    "name": "Tom Farley",
+    "email": "tommy@scopeblind.com"
+  },
+  "license": "MIT"
+}

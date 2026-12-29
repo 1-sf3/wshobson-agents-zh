@@ -1,0 +1,21 @@
+{
+  "name": "superself",
+  "version": "1.0.0",
+  "description": "驱动 Superself self CLI：项目状态的版本管理——目标、决策、工作单元、报告，存为代码仓外的只追加事件日志",
+  "skills": "./skills/",
+  "author": {
+    "name": "fxylabs",
+    "url": "https://github.com/fxylabs"
+  },
+  "homepage": "https://github.com/fxylabs/superself",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "Apache-2.0",
+  "keywords": [
+    "superself"
+  ],
+  "interface": {
+    "displayName": "Superself 项目状态",
+    "shortDescription": "驱动 Superself self CLI：项目状态的版本管理——目标、决策、工作单元、报告，存为代码仓外的只追加事件日志",
+    "category": "编程"
+  }
+}

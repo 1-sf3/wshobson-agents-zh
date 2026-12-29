@@ -1,0 +1,29 @@
+{
+  "name": "ui-design",
+  "version": "1.0.6",
+  "description": "移动端（iOS、Android、React Native）与 Web 应用的全面 UI/UX 设计：设计系统、无障碍与现代模式",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "homepage": "https://github.com/wshobson/agents/tree/main/plugins/ui-design",
+  "repository": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "keywords": [
+    "accessibility-compliance",
+    "design-system-patterns",
+    "interaction-design",
+    "mobile-android-design",
+    "mobile-ios-design",
+    "react-native-design",
+    "responsive-design",
+    "visual-design-foundations",
+    "web-component-design"
+  ],
+  "interface": {
+    "displayName": "UI 设计",
+    "shortDescription": "移动端（iOS、Android、React Native）与 Web 应用的全面 UI/UX 设计：设计系统、无障碍与现代模式",
+    "category": "编程"
+  }
+}
